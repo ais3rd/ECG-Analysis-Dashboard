@@ -1,0 +1,43 @@
+# Data nyata hasil unduhan TIDAK di-commit: ukurannya besar dan kita ingin
+# peserta mengalami sendiri proses pengambilan data.
+data/real/
+*.dat
+*.hea
+*.atr
+*.qrs
+
+# Pengecualian: data demo panggung SENGAJA di-commit supaya live demo pada
+# hari-H tidak bergantung pada jaringan Teater B. MIT-BIH berlisensi ODC-BY 1.0
+# sehingga redistribusi turunan diizinkan dengan atribusi (lihat ATTRIBUTION.md).
+!data/demo/
+!data/demo/*.csv
+!data/demo/*.md
+data/demo/demo_preview.png
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Notebook hasil tools/build_notebooks.py. Dua notebook kurasi di notebooks/
+# tetap di-commit; yang di dalam otomatis/ bisa dibangkitkan ulang kapan saja.
+notebooks/otomatis/
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
